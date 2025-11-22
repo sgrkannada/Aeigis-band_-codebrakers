@@ -1,0 +1,3 @@
+
+pip install numpy pandas scikit-learn flask flask-cors
+pip3 install numpy pandas scikit-learn flask flask-cors && python3 create_demo_model.py && python3 run_detection.py

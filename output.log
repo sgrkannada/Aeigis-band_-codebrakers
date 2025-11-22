@@ -1,0 +1,10 @@
+Creating demo model and scaler...
+Traceback (most recent call last):
+  File "C:\Users\Mr.Saga_rix\Music\EC_hackthon\seizure_detection\raspberry_pi\demo_detection.py", line 108, in <module>
+    ensure_demo_model_exists()
+  File "C:\Users\Mr.Saga_rix\Music\EC_hackthon\seizure_detection\raspberry_pi\demo_detection.py", line 79, in ensure_demo_model_exists
+    print("\u2713 Demo model and scaler created successfully!")
+  File "C:\Users\Mr.Saga_rix\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2713' in position 0: character maps to <undefined>

@@ -1,0 +1,93 @@
+╔═══════════════════════════════════════════════════════════════════╗
+║                    AUTOMATIC CONNECTION GUIDE                      ║
+╚═══════════════════════════════════════════════════════════════════╝
+
+┌─────────────────────────────────────────────────────────────────┐
+│  STEP 1: Start Raspberry Pi Server                             │
+├─────────────────────────────────────────────────────────────────┤
+│                                                                 │
+│   On Raspberry Pi terminal:                                     │
+│   $ cd raspberry_pi                                             │
+│   $ python3 run_detection.py                                    │
+│                                                                 │
+│   You'll see:                                                   │
+│   ✓ SERVER READY                                                │
+│   📍 Your IP: 192.168.43.100                                    │
+│                                                                 │
+└─────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────┐
+│  STEP 2: Connect to Same Network                               │
+├─────────────────────────────────────────────────────────────────┤
+│                                                                 │
+│   OPTION A: Mobile Hotspot (EASIEST) ⭐                         │
+│   1. Turn ON hotspot on your phone                              │
+│   2. Connect Raspberry Pi to your hotspot                       │
+│                                                                 │
+│   OPTION B: WiFi Network                                        │
+│   1. Connect phone to WiFi                                      │
+│   2. Connect Raspberry Pi to same WiFi                          │
+│                                                                 │
+└─────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────┐
+│  STEP 3: Open App - AUTO-CONNECTS! ✨                           │
+├─────────────────────────────────────────────────────────────────┤
+│                                                                 │
+│   1. Open app on phone                                          │
+│   2. See "Scanning for Raspberry Pi..."  [BLUE]                │
+│   3. See "Found Raspberry Pi!"            [GREEN]               │
+│   4. AUTO-CONNECTS IMMEDIATELY!                                 │
+│   5. Dashboard opens with live data!      [DONE!]               │
+│                                                                 │
+│   Time: 3-5 seconds total                                       │
+│                                                                 │
+└─────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────┐
+│  WHAT HAPPENS AUTOMATICALLY:                                    │
+├─────────────────────────────────────────────────────────────────┤
+│                                                                 │
+│   ✓ App scans common IPs                                        │
+│   ✓ Finds Raspberry Pi on network                              │
+│   ✓ Tests connection to port 5000                              │
+│   ✓ Connects automatically                                      │
+│   ✓ Opens dashboard                                             │
+│   ✓ Starts receiving live data                                 │
+│                                                                 │
+│   NO MANUAL IP ENTRY NEEDED!                                    │
+│                                                                 │
+└─────────────────────────────────────────────────────────────────┘
+
+╔═══════════════════════════════════════════════════════════════════╗
+║  ✨ AUTOMATIC CONNECTION - JUST WORKS! ✨                         ║
+╠═══════════════════════════════════════════════════════════════════╣
+║                                                                   ║
+║  ✓ No manual IP entry                                            ║
+║  ✓ No complex setup                                              ║
+║  ✓ Just open app and go!                                         ║
+║  ✓ Works in 3-5 seconds                                          ║
+║  ✓ Reconnects automatically if dropped                           ║
+║                                                                   ║
+║  Total Setup Time: 30 seconds                                    ║
+║  Connection Time: 3-5 seconds                                    ║
+║                                                                   ║
+╚═══════════════════════════════════════════════════════════════════╝
+
+NETWORK DIAGRAM:
+
+     📱 Phone (App)              🖥️ Raspberry Pi (Server)
+     ═════════════               ════════════════════════
+
+     IP: 192.168.43.1           IP: 192.168.43.100
+     Hotspot ON                 Port: 5000
+
+            │                          │
+            └──────── WiFi ────────────┘
+                   Network
+
+     App scans ──────────────────────> Server responds
+
+     Found! ─────────────────────────> Connection OK
+
+     Dashboard <───── Live Data ─────── Sensors active
